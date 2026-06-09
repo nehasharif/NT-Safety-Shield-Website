@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gas Leak Detection & Safety Solution</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+           NT Safety Shield
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="#home">Home</a>
+            </li>
+
+            <li>
+                <a href="#about">About</a>
+            </li>
+
+            <li>
+                <a href="#calculator">Risk Calculator</a>
+            </li>
+
+            <li>
+                <a href="#tips">Safety Tips</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Gas Leak Detection & Safety Solution
+            </h1>
+
+            <p>
+                A Smart Awareness System for Home Safety & Prevention
+            </p>
+
+            <button onclick="scrollToSection('calculator')">
+                Check Risk Now
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about" class="section">
+
+        <h2>
+            About Gas Leaks
+        </h2>
+
+        <p>
+            Gas leaks are dangerous and may cause fire, explosion,
+            health problems and property damage. This portal helps
+            users identify common gas leak symptoms and provides
+            emergency safety recommendations.
+        </p>
+
+        <br>
+
+        <h3 style="text-align:center;">
+            Common Signs of Gas Leakage
+        </h3>
+
+        <br>
+
+        <ul style="max-width:700px; margin:auto;">
+
+            <li>Unusual gas smell in the house</li>
+
+            <li>Yellow or orange stove flame</li>
+
+            <li>Hissing sound near gas pipes</li>
+
+            <li>Poor ventilation in kitchen areas</li>
+
+            <li>Dizziness or headache near leakage area</li>
+
+        </ul>
+
+    </section>
+
+    <!-- RISK ASSESSMENT -->
+
+    <section id="calculator" class="section card">
+
+        <h2>
+            Gas Leak Risk Assessment
+        </h2>
+
+        <label>
+            Do you smell gas in your home?
+        </label>
+
+        <select id="smell">
+
+            <option value="0">
+                No Smell
+            </option>
+
+            <option value="15">
+                Sometimes
+            </option>
+
+            <option value="30">
+                Frequently
+            </option>
+
+        </select>
+
+        <label>
+            What is the color of your stove flame?
+        </label>
+
+        <select id="flame">
+
+            <option value="0">
+                Blue (Normal)
+            </option>
+
+            <option value="25">
+                Yellow / Orange
+            </option>
+
+        </select>
+
+        <label>
+            Do you hear a hissing sound near gas pipes?
+        </label>
+
+        <select id="sound">
+
+            <option value="0">
+                No
+            </option>
+
+            <option value="30">
+                Yes
+            </option>
+
+        </select>
+
+        <label>
+            Ventilation Condition
+        </label>
+
+        <select id="ventilation">
+
+            <option value="0">
+                Good
+            </option>
+
+            <option value="10">
+                Average
+            </option>
+
+            <option value="20">
+                Poor
+            </option>
+
+        </select>
+
+        <button onclick="calculateRisk()">
+            Analyze Risk
+        </button>
+
+        <div id="result"></div>
+
+    </section>
+
+    <!-- SAFETY TIPS -->
+
+    <section id="tips" class="section">
+
+        <h2>
+            Safety Tips Generator
+        </h2>
+
+        <button onclick="generateTip()">
+            Generate Tip
+        </button>
+
+        <p id="tipBox"></p>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="section">
+
+        <h2>
+            Project Information
+        </h2>
+
+        <p>
+            Neha Project - Gas Leak Detection Kit
+        </p>
+
+        <p>
+            Developed for Gas Safety Awareness & Risk Assessment
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 GasSafe Solution | All Rights Reserved
+        </p>
+
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

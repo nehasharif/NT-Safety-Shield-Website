@@ -1,0 +1,297 @@
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#19294f;
+    color:white;
+    line-height:1.6;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(3, 30, 97, 0.95);
+    backdrop-filter:blur(10px);
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid rgba(15, 22, 66, 0.1);
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:700;
+    color:#4baced;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+    font-weight:500;
+}
+
+.nav-links a:hover{
+    color:#4baced;
+}
+
+/* Hero Section */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:60px 20px;
+
+    background:
+    linear-gradient(
+    rgba(25, 39, 71, 0.85),
+    rgba(24, 38, 71, 0.85)),
+
+    url(WhatsApp\ Image\ 2026-06-10\ at\ 1.00.29\ AM.jpeg);
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content h1{
+    font-size:3.5rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    color:#cbd5e1;
+    font-size:1.2rem;
+    margin-bottom:25px;
+}
+
+.hero button{
+    padding:15px 30px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    color:white;
+
+    background:
+    linear-gradient(
+    135deg,
+    #4baced,
+    #4baced);
+
+    transition:.4s;
+}
+
+.hero button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 20px rgba(34,197,94,.4);
+}
+
+/* Sections */
+
+.section{
+    padding:80px 10%;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#4baced;
+    font-size:2.3rem;
+}
+
+.section p{
+    color:#d1d5db;
+    text-align:center;
+}
+
+/* Glass Card */
+
+.card{
+    max-width:750px;
+    margin:auto;
+
+    background:
+    rgba(255,255,255,.05);
+
+    border:1px solid
+    rgba(255,255,255,.1);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+    padding:40px;
+
+    box-shadow:
+    0 10px 30px
+    rgba(0,0,0,.3);
+}
+
+/* Labels */
+
+.card label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:8px;
+    font-weight:500;
+}
+
+/* Inputs */
+
+.card select{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+
+    background:#1e293b;
+    color:white;
+
+    margin-bottom:15px;
+}
+
+/* Button */
+
+.card button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+
+    background:
+    linear-gradient(
+    135deg,
+    #830f0f,
+    #a71d1d);
+
+    color:white;
+    font-size:1rem;
+
+    transition:.3s;
+}
+
+.card button:hover{
+    transform:scale(1.02);
+}
+
+/* Result Box */
+
+#result{
+    margin-top:25px;
+    padding:20px;
+    border-radius:15px;
+    background:#263753;
+    line-height:1.8;
+}
+
+#result h3{
+    margin-bottom:10px;
+}
+
+#result ul{
+    margin-left:20px;
+}
+
+/* Safety Tips */
+
+#tips button{
+    display:block;
+    margin:20px auto;
+
+    padding:15px 25px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#4baced;
+
+    color:white;
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#tips button:hover{
+    background:#4baced;
+}
+
+#tipBox{
+    max-width:700px;
+    margin:20px auto;
+
+    background:#233149;
+
+    padding:20px;
+    border-radius:15px;
+
+    text-align:center;
+}
+
+/* Contact */
+
+#contact{
+    background:#022672;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#0b195a;
+    color:#94a3b8;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .hero-content h1{
+        font-size:2.2rem;
+    }
+
+    .hero-content p{
+        font-size:1rem;
+    }
+
+    .section{
+        padding:60px 6%;
+    }
+
+    .card{
+        padding:25px;
+    }
+}
